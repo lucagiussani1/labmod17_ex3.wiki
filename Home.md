@@ -24,7 +24,7 @@ creare un bordo inerno all' ottagono con insert e estrudere verso il basso con u
 ![](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/5.PNG)
 
 # COMPETAMENTO MODELLO 
-## creare loop di supporto dove vogliamo rinforzare i bordi (in alternativa si può usare il comando crease, portando il valore a 1) aggiungere un turbosmooth con 3 iterazioni
+### creare loop di supporto dove vogliamo rinforzare i bordi (in alternativa si può usare il comando crease, portando il valore a 1) aggiungere un turbosmooth con 3 iterazioni
 ![](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/7.PNG)
 
 
