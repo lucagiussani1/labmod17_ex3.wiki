@@ -14,7 +14,7 @@
 ### Con il comando swift loop creare 3 loop orizzontali e 3 loop verticali in corrispondenza di dove vogliamo creare il buco
 Creare un cilindro con 8 lati cancellando tutte le facce tranne quella di fondo 
 Con gli snap posizionare la faccia a 8 lati in mezzo ai 6 loop prima creati 
-![](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/5.PNG)
+![](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/4.PNG)
 
 # COMPLETAMENTO BUCO PER LO SCARICO
 ### Con il comando attach unire la faccia ad 8 lati con la vasca 
