@@ -1,6 +1,6 @@
 # BORDO DELLA VASCA
 ### con editable poly selezionare la faccia superiore e con il comando insert aggiungere un rettangolo di edges interni per creare una nuova faccia, estrudete verso il bassso la nuova faccia creando una cavità nel parallelepipedo
-:[](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/1.PNG)
+![](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex3/master/img/tutorial/1.PNG)
 
 # PARETI INCLINATE
 ### Creare l'inclinazione della parete della vasca selezionando la faccia inferiore e usando il comando comando scala per renderla più piccola. il comando scala deve esssere usato in modo differente a seconda degli assi perchè le pareti interne della vasca non hannno inclinazioni uguali
